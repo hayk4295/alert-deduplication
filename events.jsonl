@@ -1,0 +1,6 @@
+{"source":"monitor","key":"web-health","timestamp":1000,"state":"firing","note":"First check failed"}
+{"source":"monitor","key":"web-health","timestamp":1010,"state":"firing","note":"Still failing"}
+{"source":"monitor","key":"disk-space","timestamp":1011,"state":"firing","note":"Independent key"}
+{"source":"monitor","key":"web-health","timestamp":1020,"state":"resolved","note":"Health restored"}
+{"source":"monitor","key":"web-health","timestamp":1015,"state":"firing","note":"Late delivery"}
+{"source":"monitor","key":"web-health","timestamp":1030,"state":"firing","note":"A new outage"}
